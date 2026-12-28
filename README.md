@@ -61,9 +61,9 @@
 <img src="./assets/images/icon.png" alt="Footer banner" />
 
 <!-- feed start -->
+- Dec 27 - [Flashhhhhhzj released v0.2.2 at Flashhhhhhzj/Better-Speedtest](https://github.com/Flashhhhhhzj/Better-Speedtest/releases/tag/v0.2.2)
+- Dec 27 - [Flashhhhhhzj pushed Better-Speedtest](https://github.com/Flashhhhhhzj/Better-Speedtest/compare/8ac59d903a...0d222ed659)
+- Dec 27 - [Flashhhhhhzj released v0.2.1 at Flashhhhhhzj/Better-Speedtest](https://github.com/Flashhhhhhzj/Better-Speedtest/releases/tag/v0.2.1)
+- Dec 27 - [Flashhhhhhzj released v0.2.0 at Flashhhhhhzj/Better-Speedtest](https://github.com/Flashhhhhhzj/Better-Speedtest/releases/tag/v0.2.0)
 - Dec 20 - [Flashhhhhhzj starred the-shop/mitnc](https://github.com/the-shop/mitnc)
-- Dec 14 - [Flashhhhhhzj pushed mac-task-manager](https://github.com/Flashhhhhhzj/mac-task-manager/compare/fee01a31e6...cfa2b73fe8)
-- Dec 14 - [Flashhhhhhzj contributed to Flashhhhhhzj/mac-task-manager](https://github.com/Flashhhhhhzj/mac-task-manager/pull/17)
-- Dec 14 - [Flashhhhhhzj contributed to Flashhhhhhzj/mac-task-manager](https://github.com/Flashhhhhhzj/mac-task-manager/pull/17)
-- Dec 14 - [Flashhhhhhzj created a branch](https://github.com/Flashhhhhhzj/mac-task-manager/compare/0000000000...170da3ecfb)
 <!-- feed end -->
